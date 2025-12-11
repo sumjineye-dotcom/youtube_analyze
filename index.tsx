@@ -8,6 +8,7 @@ import ApiGuidePage from './pages/ApiGuidePage.tsx';
 import AdminPage from './pages/AdminPage.tsx';
 import DownloadProgressPage from './pages/DownloadProgressPage.tsx';
 import DownloadPage from './pages/DownloadPage.tsx';
+import ThumbnailExtractorPage from './pages/ThumbnailExtractorPage.tsx';
 
 const rootElement = document.getElementById('root');
 if (!rootElement) {
@@ -25,6 +26,7 @@ root.render(
         <Route path="/admin" element={<AdminPage />} />
         <Route path="/download-progress" element={<DownloadProgressPage />} />
         <Route path="/download" element={<DownloadPage />} />
+        <Route path="/thumbnail" element={<ThumbnailExtractorPage />} />
       </Routes>
     </BrowserRouter>
   </React.StrictMode>

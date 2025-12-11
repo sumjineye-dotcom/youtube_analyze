@@ -1360,6 +1360,12 @@ const App: React.FC = () => {
             >
               🗝️ API 키 발급 방법
             </a>
+            <a
+              href="/thumbnail"
+              className="px-4 py-2 bg-gradient-to-br from-cyan-600 to-cyan-800 hover:from-cyan-500 hover:to-cyan-700 text-white rounded-lg transition-all border border-cyan-500/50 text-sm font-medium shadow-lg shadow-cyan-500/30"
+            >
+              🖼️ 썸네일 추출기
+            </a>
             <div className="flex items-center gap-2">
               <button
                 onClick={() => setShowApiKeyModal(true)}
